@@ -24,26 +24,29 @@ const area = areas.find((a) => a.slug === post.data.area) ?? areas[0];
 const fmt = (d: Date) => d.toLocaleDateString('en-CA', { year: 'numeric', month: 'long', day: 'numeric' });
 const all = (await getCollection('blog', ({ data }) => !data.draft)).filter((p) => p.id !== post.id).sort((a, b) => b.data.publishDate.valueOf() - a.data.publishDate.valueOf()).slice(0, 3);
 const crumbs = [{ name: 'Blog', path: '/blog' }, { name: post.data.title, path }];
-/** One photo per post; add new post ids here. Falls back to the team briefing photo. */
+/** One header photo per post (never reuse a photo used on another page); add new post ids here. */
 const postPhotos: Record<string, (typeof photos)[keyof typeof photos]> = {
-  'how-to-become-a-security-guard-in-ontario': photos.teamBriefing,
-  'how-to-check-if-a-security-company-is-licensed-in-ontario': photos.teamUniform,
+  'how-to-become-a-security-guard-in-ontario': photos.oldTeamBacks,
+  'how-to-check-if-a-security-company-is-licensed-in-ontario': photos.oldBusinesswoman,
 };
-const postPhoto = postPhotos[post.id] ?? photos.teamBriefing;
+const postPhoto = postPhotos[post.id] ?? photos.oldExecutive;
 ---
 <Base title={`${post.data.title} | Secure Group`} description={post.data.description} path={path} type="article" schemas={[article({ title: post.data.title, description: post.data.description, path, published: post.data.publishDate, modified: post.data.updatedDate }), ...(post.data.faqs.length ? [faq(post.data.faqs)] : []), breadcrumbs(crumbs)]}>
   <article>
-    <header class="pt-10 pb-10 lg:pt-16">
-      <div class="wrap max-w-4xl">
+    <header class="relative overflow-hidden bg-ink pt-10 pb-12 text-paper lg:pt-16 lg:pb-16">
+      <div class="pointer-events-none absolute inset-0" aria-hidden="true">
+        <img src={postPhoto.src} alt="" width="1600" height="1000" fetchpriority="high" class="absolute inset-0 h-full w-full object-cover opacity-45 grayscale" />
+        <div class="absolute inset-0 bg-gradient-to-r from-ink via-ink/80 to-ink/35"></div>
+      </div>
+      <div class="wrap relative max-w-4xl [&_nav]:text-paper/60">
         <Breadcrumbs items={[{ name: 'Blog', path: '/blog' }, { name: post.data.category, path: '/blog' }]} />
-        <p class="eyebrow mt-8">{post.data.category}</p>
+        <p class="eyebrow mt-8 !text-gold">{post.data.category}</p>
         <h1 class="mt-4">{post.data.title}</h1>
-        <p class="mt-6 max-w-2xl text-xl text-ink-soft">{post.data.description}</p>
-        <p class="mt-6 text-sm text-ink-soft">By {site.name} · {fmt(post.data.publishDate)}{post.data.updatedDate && ` · Updated ${fmt(post.data.updatedDate)}`}</p>
+        <p class="mt-6 max-w-2xl text-xl text-paper/80">{post.data.description}</p>
+        <p class="mt-6 text-sm text-paper/60">By {site.name} · {fmt(post.data.publishDate)}{post.data.updatedDate && ` · Updated ${fmt(post.data.updatedDate)}`}</p>
       </div>
     </header>
-    <div class="wrap max-w-4xl pb-12"><img src={postPhoto.src} alt={postPhoto.alt} width="1600" height="900" loading="eager" class="aspect-[21/9] w-full rounded-2xl object-cover" /></div>
-    <div class="wrap grid gap-14 pb-16 lg:grid-cols-[minmax(0,1fr)_20rem]">
+    <div class="wrap grid gap-14 pt-12 pb-16 lg:grid-cols-[minmax(0,1fr)_20rem]">
       <div class="prose-plain max-w-3xl text-[1.08rem]"><Content /></div>
       <aside class="space-y-5 lg:sticky lg:top-24 lg:self-start">
         <div class="card">

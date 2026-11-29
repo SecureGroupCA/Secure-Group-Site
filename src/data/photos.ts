@@ -1,6 +1,8 @@
 /**
  * Real company photos. Older ones come from Instagram (@securegroup, saved 2020) and are 640x640.
  * Newer ones (2023-2026) come from the Social Media folder and the owner's "website photos" zip (2026-11-19).
+ * Photos in /images/company/ come from the owner's "Company pictures" zip (2026-11-20).
+ * Photos in /images/oldsite/ come from the company's previous WordPress site (secure-group.ca, 2026-11-19). Some are stock licensed for that site.
  * All newer photos are resized and saved without location data. Camera screens were cropped out and a plate blurred.
  * Never use Instagram posts that advertise camera/CCTV monitoring, show pay rates,
  * or show a client's logo or staff faces.
@@ -75,38 +77,61 @@ export const photos = {
   stockGlassTower: { src: '/images/stock/stock-glass-tower-sky.jpg', alt: 'Glass office tower against a blue sky', stock: true },
   stockRainyStreet: { src: '/images/stock/stock-rainy-night-street.jpg', alt: 'Quiet city street at night after rain', stock: true },
   stockWetRoad: { src: '/images/stock/stock-wet-road-night.jpg', alt: 'Wet city road at night with reflections', stock: true },
+  oldGuardPatrolCar: { src: '/images/oldsite/guard-patrol-car-bw.jpg', alt: 'Secure Group guard standing beside a response patrol car' },
+  oldGuardResponseCar: { src: '/images/oldsite/guard-response-car-bw.jpg', alt: 'Secure Group response officer beside the patrol car' },
+  oldResponseCarNight: { src: '/images/oldsite/response-car-night-bw.jpg', alt: 'Secure Group response patrol car at night' },
+  oldTwoGuards: { src: '/images/oldsite/two-guards-bw.jpg', alt: 'Two Secure Group guards in uniform' },
+  oldTwoPatrolCars: { src: '/images/oldsite/two-patrol-cars-dusk.jpg', alt: 'Two Secure Group patrol cars at dusk' },
+  oldDealership: { src: '/images/oldsite/dealership-aerial-bw.jpg', alt: 'Car dealership lot seen from above' },
+  oldCleaning: { src: '/images/oldsite/cleaning-bw.jpg', alt: 'Cleaning a wall after damage' },
+  oldHazmat: { src: '/images/oldsite/hazmat-cleaning-bw.jpg', alt: 'Worker in protective suit cleaning a surface' },
+  oldRadioMan: { src: '/images/oldsite/radio-man-bw.jpg', alt: 'Security professional speaking into a radio' },
+  oldRadioHand: { src: '/images/oldsite/radio-hand-bw.jpg', alt: 'Hand holding a two-way radio' },
+  oldCranes: { src: '/images/oldsite/cranes-bw.jpg', alt: 'Construction cranes over a high-rise build' },
+  oldExecutive: { src: '/images/oldsite/executive-protection-bw.jpg', alt: 'Close protection officer beside a client' },
+  oldCityHall: { src: '/images/oldsite/city-hall-bw.jpg', alt: 'Toronto City Hall' },
+  oldHospitalEmergency: { src: '/images/oldsite/hospital-emergency-bw.jpg', alt: 'Hospital emergency entrance' },
+  oldHospitalEntrance: { src: '/images/oldsite/hospital-entrance-bw.jpg', alt: 'Hospital emergency entrance from the street' },
+  oldRetailPlaza: { src: '/images/oldsite/retail-plaza-bw.jpg', alt: 'Commercial plaza storefronts' },
+  oldBusinesswoman: { src: '/images/oldsite/businesswoman-bw.jpg', alt: 'Professional woman standing in an office' },
+  oldTowers: { src: '/images/oldsite/towers-looking-up-bw.jpg', alt: 'Office towers seen from below' },
+  oldMallAtrium: { src: '/images/oldsite/mall-atrium-bw.jpg', alt: 'Shopping centre atrium' },
+  oldTeamBacks: { src: '/images/oldsite/security-team-backs-bw.jpg', alt: 'Security team seen from behind' },
+  oldWaiter: { src: '/images/oldsite/waiter-bw.jpg', alt: 'Server carrying glasses at an event' },
+  oldDetective: { src: '/images/oldsite/detective-bw.jpg', alt: 'Investigator in a hat and coat' },
+  oldFamilyHands: { src: '/images/oldsite/family-hands-bw.jpg', alt: 'Hands holding a paper family cut-out' },
+  oldDocuments: { src: '/images/oldsite/documents-bw.jpg', alt: 'Reviewing documents at a desk' },
+  coEventGuards: { src: '/images/company/event-guards-hi-vis.jpg', alt: 'Two Secure Group guards in high-visibility vests at an outdoor event' },
+  coLobbyGuard: { src: '/images/company/lobby-guard.jpg', alt: 'Secure Group guard at the front desk of a building lobby' },
+  coSupervisorNight: { src: '/images/company/supervisor-car-night.jpg', alt: 'Secure Group supervisor patrol car at night' },
+  coCarEntrance: { src: '/images/company/patrol-car-elegant-entrance.jpg', alt: 'Secure Group patrol car at the entrance of a residential building' },
+  coAlbertaDoorway: { src: '/images/company/alberta-guard-doorway.jpg', alt: 'Secure Group guard checking a building stairwell in winter' },
+  coSiteCheckIn: { src: '/images/company/site-check-in-desk.jpg', alt: 'Secure Group guards at a construction site check-in desk' },
+  coFirePanel: { src: '/images/company/guard-fire-panel.jpg', alt: 'Secure Group guard checking a fire alarm panel and calling on the radio' },
+  coStoreEntrance: { src: '/images/company/guard-store-entrance.jpg', alt: 'Secure Group guard standing at a store entrance' },
+  coCityDusk: { src: '/images/company/guard-city-dusk.jpg', alt: 'Secure Group guard on patrol beside condo towers at dusk' },
+  coGarage: { src: '/images/company/guard-garage-hi-vis.jpg', alt: 'Secure Group guard in a high-visibility vest in an industrial garage' },
+  coEstate: { src: '/images/company/estate-patrol-sign.jpg', alt: 'Secure Group sign at the entrance of a private estate' },
+  coSecuringDoor: { src: '/images/company/guard-securing-door.jpg', alt: 'Secure Group officer securing a building door after an alarm' },
+  coPrivateParking: { src: '/images/company/private-parking-sign.jpg', alt: 'Secure Group private parking sign at a managed property' },
 } satisfies Record<string, Photo>;
 
 /** Home page "On the job" strip (8 photos, 2 rows of 4). */
 export const onTheJob: Photo[] = [
-  photos.teamBriefing,
-  photos.signGateTownhomes,
-  photos.conciergeDesk,
-  photos.supervisorPatrolCar,
-  photos.nightGatePatrol,
-  photos.signCondoGate,
-  photos.patrolSubdivisionStreet,
-  photos.signNoTrespassing,
+  photos.siteClipboard,
+  photos.signDowntown,
+  photos.nightSiteSign,
+  photos.constructionFence,
 ];
 
-/** About page gallery: the best 18 (3 rows of 6). */
+/** About page gallery. Each photo on the site is used on one page only. */
 export const gallery: Photo[] = [
-  photos.teamBriefing,
-  photos.signGateTownhomes,
-  photos.conciergeDesk,
-  photos.supervisorPatrolCar,
-  photos.nightGatePatrol,
-  photos.signCondoGate,
-  photos.patrolSubdivisionStreet,
-  photos.signSunset,
-  photos.signDowntown,
-  photos.signBrickHomes,
-  photos.nightSiteSign,
+  photos.excavatorSite,
   photos.signTownhomes,
-  photos.subdivisionPatrol,
-  photos.signFence,
-  photos.patrolCarField,
-  photos.signCrane,
-  photos.trafficControl,
-  photos.signCondoTower,
+  photos.oldGuardResponseCar,
+  photos.frontDesk,
+  photos.signBrickHomes,
+  photos.oldGuardPatrolCar,
+  photos.signGate,
+  photos.officeGear,
 ];

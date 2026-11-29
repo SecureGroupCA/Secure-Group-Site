@@ -20,7 +20,7 @@ export interface Service {
 export const services: Service[] = [
   {
     slug: 'security-guards',
-    photo: photos.teamUniform,
+    photo: photos.coCityDusk,
     group: 'guarding',
     name: 'Security Guards',
     short: 'A trained, licensed guard at your door, lobby, gate or site. Any shift, any day.',
@@ -58,7 +58,7 @@ export const services: Service[] = [
   },
   {
     slug: 'mobile-patrol',
-    photo: photos.patrolCarField,
+    photo: photos.coSupervisorNight,
     group: 'guarding',
     name: 'Mobile Patrol',
     short: 'A marked patrol vehicle visits your property at random times through the night.',
@@ -95,7 +95,7 @@ export const services: Service[] = [
   },
   {
     slug: 'construction-site-security',
-    photo: photos.signGateTownhomes,
+    photo: photos.coSiteCheckIn,
     group: 'guarding',
     name: 'Construction Site Security',
     short: 'Guards and cameras that stop theft, trespassing and vandalism on your job site.',
@@ -132,7 +132,7 @@ export const services: Service[] = [
   },
   {
     slug: 'condo-security',
-    photo: photos.conciergeDesk,
+    photo: photos.coLobbyGuard,
     group: 'guarding',
     name: 'Condo & Building Security',
     short: 'Friendly, professional guards for your lobby, parking garage and common areas.',
@@ -207,7 +207,7 @@ export const services: Service[] = [
   },
   {
     slug: 'fire-alarm-monitoring',
-    photo: photos.stockGlassFacade,
+    photo: photos.coFirePanel,
     name: 'Fire Alarm Monitoring',
     group: 'systems',
     short: 'Your fire alarm is connected to a station that calls the fire department fast.',
@@ -284,7 +284,7 @@ export const services: Service[] = [
   },
   {
     slug: 'alarm-response',
-    photo: photos.supervisorPatrolCar,
+    photo: photos.coSecuringDoor,
     group: 'guarding',
     name: 'Alarm Response',
     short: 'When your alarm goes off at 3 a.m., we go so you do not have to.',
@@ -321,7 +321,7 @@ export const services: Service[] = [
   },
   {
     slug: 'investigations',
-    photo: photos.stockRainyStreet,
+    photo: photos.oldDetective,
     group: 'guarding',
     name: 'Investigations & Executive Protection',
     short: 'Private investigators and close protection for people and companies who need discretion.',
@@ -358,7 +358,7 @@ export const services: Service[] = [
   },
   {
     slug: 'clean-up',
-    photo: photos.signBarricade,
+    photo: photos.oldHazmat,
     group: 'guarding',
     name: 'Clean-Up Services',
     short: 'After a break-in, a flood or a fire, we help you clean up and secure the site.',

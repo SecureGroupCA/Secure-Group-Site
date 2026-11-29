@@ -17,7 +17,7 @@ export interface Sector {
 export const sectors: Sector[] = [
   {
     slug: 'construction',
-    photo: photos.signSunset,
+    photo: photos.oldCranes,
     name: 'Construction',
     short: 'High-rise and low-rise job sites across Ontario, British Columbia and Alberta.',
     seoTitle: 'Construction Site Security Company in Ontario, BC & Alberta | Secure Group',
@@ -36,7 +36,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'condos-and-residential',
-    photo: photos.signCondoGate,
+    photo: photos.coCarEntrance,
     name: 'Condos & Residential',
     short: 'Lobbies, garages and common areas where residents want to feel safe.',
     seoTitle: 'Condo & Residential Security Guards in Ontario, BC & Alberta | Secure Group',
@@ -55,7 +55,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'property-management',
-    photo: photos.signFence,
+    photo: photos.coPrivateParking,
     name: 'Property Management',
     short: 'One security partner for every building in your portfolio.',
     seoTitle: 'Security Services for Property Managers in Ontario, BC & Alberta | Secure Group',
@@ -74,7 +74,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'retail',
-    photo: photos.stockMall,
+    photo: photos.coStoreEntrance,
     name: 'Retail',
     short: 'Loss prevention and a safe feeling for staff and shoppers.',
     seoTitle: 'Retail Security Guards & Loss Prevention in Ontario, BC & Alberta | Secure Group',
@@ -93,7 +93,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'industrial-and-warehouse',
-    photo: photos.patrolCarOpenLot,
+    photo: photos.coGarage,
     name: 'Industrial & Warehouse',
     short: 'Gates, truck yards and loading docks that run 24 hours.',
     seoTitle: 'Warehouse & Industrial Security in Ontario, BC & Alberta | Secure Group',
@@ -112,7 +112,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'government',
-    photo: photos.stockGovernment,
+    photo: photos.oldCityHall,
     name: 'Government Facilities',
     short: 'Access control and visitor screening for public buildings.',
     seoTitle: 'Security for Government & Public Facilities in Ontario, BC & Alberta | Secure Group',
@@ -130,7 +130,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'health-care',
-    photo: photos.stockHospital,
+    photo: photos.oldHospitalEmergency,
     name: 'Health Care',
     short: 'Calm, trained guards for clinics, pharmacies and care homes.',
     seoTitle: 'Health Care Security Guards in Ontario, BC & Alberta | Secure Group',
@@ -148,7 +148,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'automotive',
-    photo: photos.patrolCarNewHomes,
+    photo: photos.oldDealership,
     name: 'Automotive',
     short: 'Dealership lots and service bays, watched all night.',
     seoTitle: 'Car Dealership Security in Ontario, BC & Alberta | Secure Group',
@@ -166,7 +166,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'hospitality',
-    photo: photos.stockHotel,
+    photo: photos.coEventGuards,
     name: 'Hospitality',
     short: 'Hotels, banquet halls and events that stay welcoming and safe.',
     seoTitle: 'Hotel & Event Security in Ontario, BC & Alberta | Secure Group',
@@ -184,7 +184,7 @@ export const sectors: Sector[] = [
   },
   {
     slug: 'law-firms',
-    photo: photos.stockLaw,
+    photo: photos.oldDocuments,
     name: 'Law Firms',
     short: 'Discreet security and investigations for legal offices.',
     seoTitle: 'Security & Investigations for Law Firms in Ontario, BC & Alberta | Secure Group',

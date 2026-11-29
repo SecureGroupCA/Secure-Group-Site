@@ -55,7 +55,7 @@ export const areas: Area[] = [
   },
   {
     slug: 'mississauga',
-    photo: photos.supervisorPatrolCar,
+    photo: photos.patrolCars,
     name: 'Mississauga',
     region: 'Peel Region',
     province: 'ontario',
@@ -162,7 +162,7 @@ export const areas: Area[] = [
   },
   {
     slug: 'markham',
-    photo: photos.signCondoGate,
+    photo: photos.signCondoTower,
     name: 'Markham',
     region: 'York Region',
     province: 'ontario',
@@ -188,7 +188,7 @@ export const areas: Area[] = [
   },
   {
     slug: 'richmond-hill',
-    photo: photos.conciergeDesk,
+    photo: photos.coEstate,
     name: 'Richmond Hill',
     region: 'York Region',
     province: 'ontario',
@@ -543,7 +543,7 @@ export const areas: Area[] = [
   // ───────────── Alberta ─────────────
   {
     slug: 'calgary',
-    photo: photos.stockCalgary,
+    photo: photos.coAlbertaDoorway,
     name: 'Calgary',
     region: 'Southern Alberta',
     province: 'alberta',

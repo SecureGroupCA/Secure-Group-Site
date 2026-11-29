@@ -24,7 +24,7 @@ const others = provinces.filter((x) => x.slug !== p.slug);
 const crumbs = [{ name: 'Areas', path: '/areas' }, { name: p.name, path }];
 ---
 <Base title={p.seoTitle} description={p.description} path={path} schemas={[serviceSchema(`Security guard services in ${p.name}`, p.description, path, p.name, 'State'), faq(p.faqs), breadcrumbs(crumbs)]}>
-  <PageHero eyebrow={`Areas · ${p.name}`} title={p.h1} lead={p.lead} crumbs={crumbs} dark>
+  <PageHero image={p.photo} eyebrow={`Areas · ${p.name}`} title={p.h1} lead={p.lead} crumbs={crumbs} dark>
     <div class="mt-8 flex flex-col gap-3 sm:flex-row">
       <a href={site.phoneHref} class="btn btn-gold">Call {site.phone}</a>
       <a href="#quote" class="btn btn-ghost-light">Get a quote in {p.short}</a>
@@ -36,7 +36,6 @@ const crumbs = [{ name: 'Areas', path: '/areas' }, { name: p.name, path }];
   <section class="section">
     <div class="wrap grid gap-14 lg:grid-cols-[1.3fr_1fr]">
       <div>
-        <img src={p.photo.src} alt={p.photo.alt} width="1600" height="1067" loading="eager" class="mb-10 aspect-[16/10] w-full rounded-2xl object-cover" />
         <div class="prose-plain text-lg">{p.intro.map((t) => <p>{t}</p>)}</div>
 
         <div class="mt-10 rounded-2xl bg-mist p-7">

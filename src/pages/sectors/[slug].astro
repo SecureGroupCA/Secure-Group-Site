@@ -17,7 +17,7 @@ const path = `/sectors/${s.slug}`;
 const svc = s.services.map((slug) => services.find((x) => x.slug === slug)!).filter(Boolean);
 ---
 <Base title={s.seoTitle} description={s.description} path={path} schemas={[serviceSchema(`${s.name} security`, s.description, path), faq(s.faqs), breadcrumbs([{ name: 'Who we protect', path: '/sectors' }, { name: s.name, path }])]}>
-  <PageHero eyebrow="Who we protect" title={`${s.name} security`} lead={s.short} crumbs={[{ name: 'Who we protect', path: '/sectors' }, { name: s.name, path }]} dark>
+  <PageHero image={s.photo} eyebrow="Who we protect" title={`${s.name} security`} lead={s.short} crumbs={[{ name: 'Who we protect', path: '/sectors' }, { name: s.name, path }]} dark>
     <div class="mt-8 flex flex-col gap-3 sm:flex-row">
       <a href={site.phoneHref} class="btn btn-gold">Call {site.phone}</a>
       <a href="#quote" class="btn btn-ghost-light">Get a quote</a>
@@ -27,7 +27,6 @@ const svc = s.services.map((slug) => services.find((x) => x.slug === slug)!).fil
   <section class="section">
     <div class="wrap grid gap-14 lg:grid-cols-[1.3fr_1fr]">
       <div>
-        {s.photo && <img src={s.photo.src} alt={s.photo.alt} width="1200" height="900" loading="eager" class="mb-10 aspect-[4/3] w-full rounded-2xl object-cover" />}
         <div class="prose-plain text-lg">{s.intro.map((p) => <p>{p}</p>)}</div>
         <div class="mt-12 grid gap-8 sm:grid-cols-2">
           <div class="rounded-2xl border border-line bg-white p-7">
