@@ -14,7 +14,7 @@ import { sectors } from '@/data/sectors';
 import { provinces } from '@/data/provinces';
 import { areasIn } from '@/data/areas';
 import { faq } from '@/lib/schema';
-import { onTheJob, photos } from '@/data/photos';
+import { onTheJob, ourPeople, photos } from '@/data/photos';
 
 const faqs = [
   { q: 'How fast can you send a guard?', a: 'In Vaughan and the GTA, often within 2 hours. In other cities, we agree on a start date when you call.' },
@@ -106,6 +106,30 @@ const reviews = [
       <p class="mt-3 max-w-2xl text-ink-soft">These are our own guards and patrols at work. No stock photos.</p>
       <div class="mt-10 grid grid-cols-2 gap-3 md:grid-cols-4">
         {onTheJob.map((p) => <img src={p.src} alt={p.alt} width="640" height="640" loading="lazy" class="aspect-square w-full rounded-2xl object-cover" />)}
+      </div>
+    </div>
+  </section>
+
+  <!-- Our people -->
+  <section class="section">
+    <div class="wrap">
+      <p class="eyebrow">Our people</p>
+      <h2 class="mt-3 max-w-3xl">A team as diverse as the communities we protect.</h2>
+      <p class="mt-3 max-w-2xl text-ink-soft">Our guards come from many backgrounds, just like the people they protect. You will see the same professional standard on every post, from a busy job site to a quiet condo lobby.</p>
+      <div class="mt-10 grid gap-3 md:grid-cols-2">
+        <img src={ourPeople.team.src} alt={ourPeople.team.alt} width="640" height="640" loading="lazy" class="aspect-[4/3] w-full rounded-2xl object-cover object-[50%_35%]" />
+        <img src={ourPeople.briefing.src} alt={ourPeople.briefing.alt} width="1600" height="1200" loading="lazy" class="aspect-[4/3] w-full rounded-2xl object-cover" />
+      </div>
+      <div class="mt-14 grid items-center gap-10 lg:grid-cols-[1fr_1.2fr]">
+        <div>
+          <p class="eyebrow">Concierge &amp; front desk</p>
+          <h3 class="mt-3 font-serif text-3xl">A calm, friendly face at the front door.</h3>
+          <p class="mt-4 text-ink-soft">Our concierge guards greet residents and visitors, sign in deliveries and trades, and keep the lobby safe day and night.</p>
+          <a href="/services/condo-security" class="btn btn-ink mt-6">Condo &amp; concierge security</a>
+        </div>
+        <div class="grid grid-cols-2 gap-3">
+          {ourPeople.concierge.map((p) => <img src={p.src} alt={p.alt} width="800" height="1000" loading="lazy" class="aspect-[4/5] w-full rounded-2xl object-cover object-top" />)}
+        </div>
       </div>
     </div>
   </section>

@@ -114,7 +114,13 @@ export const photos = {
   coEstate: { src: '/images/company/estate-patrol-sign.jpg', alt: 'Secure Group sign at the entrance of a private estate' },
   coSecuringDoor: { src: '/images/company/guard-securing-door.jpg', alt: 'Secure Group officer securing a building door after an alarm' },
   coPrivateParking: { src: '/images/company/private-parking-sign.jpg', alt: 'Secure Group private parking sign at a managed property' },
+  coTeamBriefingSite: { src: '/images/company/team-briefing-site.jpg', alt: 'Secure Group guards and site crew at a morning briefing on a new-home site' },
+  coLobbyGuardGlass: { src: '/images/company/lobby-guard-glass.jpg', alt: 'Secure Group concierge guard standing in a condo lobby' },
 } satisfies Record<string, Photo>;
+
+/** Home page "Our people" section (owner asked to show a diverse team and concierge work, 2026-11-29).
+ *  Never use the masked cleaning photo (owner said no). */
+export const ourPeople = { team: photos.teamPatrol, briefing: photos.coTeamBriefingSite, concierge: [photos.conciergeDesk, photos.coLobbyGuardGlass] };
 
 /** Home page "On the job" strip (8 photos, 2 rows of 4). */
 export const onTheJob: Photo[] = [
